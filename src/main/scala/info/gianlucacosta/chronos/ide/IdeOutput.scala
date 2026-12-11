@@ -4,7 +4,6 @@ import info.gianlucacosta.chronos.interpreter.Output
 import info.gianlucacosta.chronos.interpreter.atoms.Atom
 import info.gianlucacosta.helios.concurrency.AtomicStringBuilder
 
-
 class IdeOutput(outputBuffer: AtomicStringBuilder) extends Output {
   override def print(atom: Atom): Unit = {
     outputBuffer.print(atom.toString)

@@ -1,0 +1,44 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>info.gianlucacosta.aurora</groupId>
+        <artifactId>scala-base</artifactId>
+        <version>10.0.0-SNAPSHOT</version>
+    </parent>
+
+    <groupId>info.gianlucacosta.chronos</groupId>
+    <artifactId>chronos-ide</artifactId>
+    <version>4.0.0-SNAPSHOT</version>
+    <packaging>jar</packaging>
+
+    <description>Integrated development environment for the Chronos programming language</description>
+
+    <properties>
+        <mainClass>info.gianlucacosta.chronos.ide.App</mainClass>
+
+        <artifactInfoDirectory>info/gianlucacosta/chronos/ide</artifactInfoDirectory>
+
+        <appName>Chronos IDE</appName>
+        <copyrightYears>2015-2026</copyrightYears>
+        <copyrightHolder>Gianluca Costa</copyrightHolder>
+        <license>MIT</license>
+        <website>https://github.com/giancosta86/chronos-ide</website>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>info.gianlucacosta.omnieditor</groupId>
+            <artifactId>omnieditor</artifactId>
+            <version>6.0.0-SNAPSHOT</version>
+        </dependency>
+
+        <dependency>
+            <groupId>info.gianlucacosta.chronos</groupId>
+            <artifactId>chronos</artifactId>
+            <version>5.0.0-SNAPSHOT</version>
+        </dependency>
+    </dependencies>
+</project>

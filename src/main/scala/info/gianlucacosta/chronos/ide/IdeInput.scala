@@ -3,7 +3,6 @@ package info.gianlucacosta.chronos.ide
 
 import java.util.concurrent.atomic.{AtomicBoolean, AtomicReference}
 
-import info.gianlucacosta.chronos.chronos_ide.{ArtifactInfo => IdeInfo}
 import info.gianlucacosta.chronos.interpreter.atoms.{BooleanAtom, StringAtom}
 import info.gianlucacosta.chronos.interpreter.exceptions.FailedReadException
 import info.gianlucacosta.chronos.interpreter.io.BasicInput
@@ -11,17 +10,15 @@ import info.gianlucacosta.chronos.interpreter.io.BasicInput
 import scalafx.application.Platform
 import scalafx.scene.control.{Alert, ButtonBar, ButtonType, TextInputDialog}
 
-
 class IdeInput extends BasicInput {
 
   override def readString(prompt: String): StringAtom = {
     val inputBuffer = new AtomicReference[Option[String]]()
     val simpleLock = new AtomicBoolean(false)
 
-
     Platform.runLater {
       val dialog = new TextInputDialog {
-        title = IdeInfo.name
+        title = AppInfo.name
         headerText = prompt
       }
 
@@ -54,14 +51,13 @@ class IdeInput extends BasicInput {
     }
   }
 
-
   override def readBoolean(prompt: String): BooleanAtom = {
     val inputBuffer = new AtomicReference[Option[Boolean]](None)
     val simpleLock = new AtomicBoolean(false)
 
     Platform.runLater {
       val alert = new Alert(Alert.AlertType.Confirmation) {
-        title = IdeInfo.name
+        title = AppInfo.name
         headerText = prompt
       }
 

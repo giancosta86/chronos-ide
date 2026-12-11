@@ -3,10 +3,8 @@ package info.gianlucacosta.chronos.ide
 import javafx.fxml.FXML
 import javafx.scene.control.Label
 
-import info.gianlucacosta.chronos.chronos_ide.{ArtifactInfo => IdeInfo}
 import info.gianlucacosta.chronos.{ArtifactInfo => Language}
 import info.gianlucacosta.helios.desktop.DesktopUtils
-
 
 class AboutBoxController {
   @FXML
@@ -31,16 +29,16 @@ class AboutBoxController {
   def initialize {
     languageLabel.setText(s"${Language.name.toUpperCase} ${Language.version}")
 
-    titleLabel.setText(IdeInfo.name)
+    titleLabel.setText(AppInfo.name)
 
-    versionLabel.setText(s"Version ${IdeInfo.version}")
+    versionLabel.setText(s"Version ${AppInfo.version}")
 
-    copyrightLabel.setText(s"Copyright © ${IdeInfo.copyrightYears} Gianluca Costa.")
+    copyrightLabel.setText(s"Copyright © ${AppInfo.copyrightYears} Gianluca Costa.")
 
     licenseLabel.setText(
       "This software is released under the following license:\n"
         + "\n"
-        + s"\t${IdeInfo.license}"
+        + s"\t${AppInfo.license}"
     )
 
     additionalInfoLabel.setText(
