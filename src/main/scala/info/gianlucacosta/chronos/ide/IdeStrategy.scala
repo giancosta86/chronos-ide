@@ -1,8 +1,6 @@
 package info.gianlucacosta.chronos.ide
 
-import java.io.File
 import java.net.URL
-
 import info.gianlucacosta.chronos.interpreter.Interpreter
 import info.gianlucacosta.chronos.parser.BasicAstBuilder
 import info.gianlucacosta.chronos.parser.exceptions.ParsingException
@@ -10,8 +8,9 @@ import info.gianlucacosta.chronos.{ArtifactInfo => Language}
 import info.gianlucacosta.helios.concurrency.AtomicStringBuilder
 import info.gianlucacosta.helios.desktop.DesktopUtils
 import info.gianlucacosta.omnieditor.{AppStrategy, StyledCodeEditor}
-
 import scalafx.stage.FileChooser
+
+import java.nio.file.Path
 
 class IdeStrategy extends AppStrategy {
   private lazy val aboutBox = new AboutBox
@@ -49,7 +48,7 @@ class IdeStrategy extends AppStrategy {
     ).mkString
 
 
-  override def getSavedSourceFile(sourceFileChooser: FileChooser, selectedFile: File): File =
+  override def getSavedSourceFile(sourceFileChooser: FileChooser, selectedFile: Path): Path =
     selectedFile
 
 
