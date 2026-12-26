@@ -5,7 +5,7 @@
 
     <parent>
         <groupId>info.gianlucacosta.aurora</groupId>
-        <artifactId>scala-base</artifactId>
+        <artifactId>scala-base-giancosta86</artifactId>
         <version>10.0.0-SNAPSHOT</version>
     </parent>
 
@@ -15,6 +15,8 @@
     <packaging>jar</packaging>
 
     <description>Integrated development environment for the Chronos programming language</description>
+
+    <inceptionYear>2015</inceptionYear>
 
     <properties>
         <mainClass>info.gianlucacosta.chronos.ide.App</mainClass>
@@ -26,12 +28,14 @@
         <copyrightHolder>Gianluca Costa</copyrightHolder>
         <license>MIT</license>
         <website>https://github.com/giancosta86/chronos-ide</website>
+
+        <github.project>chronos-ide</github.project>
     </properties>
 
     <dependencies>
         <dependency>
             <groupId>info.gianlucacosta.omnieditor</groupId>
-            <artifactId>omnieditor</artifactId>
+            <artifactId>omni-editor</artifactId>
             <version>6.0.0-SNAPSHOT</version>
         </dependency>
 
